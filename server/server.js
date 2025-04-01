@@ -19,7 +19,8 @@ const auth = new google.auth.GoogleAuth({
 
 const sheets = google.sheets({ version: "v4", auth });
 
-const SPREADSHEET_ID = "1jAuwsKSVDEZsPMwFXHbW4qoumn4p6AFRQRLmn42awnU";
+const SPREADSHEET_ID = "1jAuwsKSVDEZsPMwFXHbW4qoumn4p6AFRQRLmn42awnU"; // Replace with your spreadsheet ID
+// The ID can be found in the URL of your Google Sheet, between "/d/" and "/edit"
 const SHEET_NAME = "Trial"; // Change this based on your sheet name
 
 app.post("/submit", async (req, res) => {
